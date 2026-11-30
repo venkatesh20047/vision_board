@@ -1,8 +1,9 @@
 flask
-opencv-python
+opencv-python-headless
 ultralytics
 numpy
 pandas
 matplotlib
 pillow
 gunicorn
+
