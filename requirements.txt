@@ -1,0 +1,8 @@
+flask
+opencv-python
+ultralytics
+numpy
+pandas
+matplotlib
+pillow
+
