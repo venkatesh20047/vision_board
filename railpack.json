@@ -1,5 +1,6 @@
 {
   "$schema": "https://schema.railpack.com",
+  "buildAptPackages": ["...", "libxcb1"],
   "deploy": {
     "aptPackages": ["...", "libxcb1"]
   }
