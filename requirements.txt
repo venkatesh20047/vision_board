@@ -6,4 +6,4 @@ pandas
 matplotlib
 pillow
 gunicorn
-
+imageio-ffmpeg
