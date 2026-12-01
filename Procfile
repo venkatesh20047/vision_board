@@ -1,1 +1,1 @@
-web: pip uninstall -y opencv-python && pip install --no-cache-dir --no-deps --force-reinstall opencv-python-headless && gunicorn app:app --bind 0.0.0.0:$PORT --timeout 120
+web: gunicorn app:app --bind 0.0.0.0:$PORT --timeout 120
